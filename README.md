@@ -1,5 +1,7 @@
 # oddrocks: find odd asteroids in Rubin's live alerts
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24707562.svg)](https://doi.org/10.5281/zenodo.24707562)
+
 Rubin sends out millions of public alerts a night, and many of them are asteroids.
 Most of those are ordinary rocks. This tool goes through them and puts the few
 odd ones at the top of a ranked list:
