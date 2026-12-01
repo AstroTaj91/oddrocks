@@ -1,0 +1,11 @@
+{
+  "title": "oddrocks: searching the Rubin Observatory alert stream for odd asteroids and missed comets",
+  "upload_type": "software",
+  "description": "Open-source tools to search the Vera C. Rubin Observatory public alert stream (via the Fink broker) for asteroids showing dust activity, unusual rotation or unusual orbits, and for known comets missing from the alert stream's solar-system association. Includes a Fink filter, a two-stage activity search with per-exposure normalisation and free-centre PSF residual tests, a sparse-photometry rotation-period search, a known-comet recovery pipeline and an N-body check against Minor Planet Center orbits.",
+  "creators": [
+    {"name": "Sarin, Taj", "affiliation": "Tempus Innovation Corp."}
+  ],
+  "license": "Apache-2.0",
+  "keywords": ["Rubin Observatory", "LSST", "alerts", "Fink", "active asteroids", "main-belt comets", "comets", "rotation periods", "astrometry"],
+  "version": "0.4.0"
+}

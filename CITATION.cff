@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "oddrocks: searching the Rubin Observatory alert stream for odd asteroids and missed comets"
+authors:
+  - family-names: Sarin
+    given-names: Taj
+    affiliation: "Tempus Innovation Corp."
+version: 0.4.0
+license: Apache-2.0
+repository-code: "https://github.com/AstroTaj91/oddrocks"
+date-released: 2026-12-01
