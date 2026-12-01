@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oddrocks"
+version = "0.4.0"
+description = "Flag active, fast-spinning and oddly-orbiting asteroids in Rubin (LSST) alerts"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "astropy",
+  "requests",
+  "pyarrow",
+  "fastavro",
+  "matplotlib",
+  "pytest",
+]
+
+[project.optional-dependencies]
+orbits = ["space-rocks"]
+live = ["fink-client"]
+
+[project.scripts]
+oddrocks = "oddrocks.cli:main"
+
+[tool.setuptools]
+packages = ["oddrocks"]
