@@ -46,3 +46,26 @@ Validation:
 
 Both main-belt objects are good targets for a short photometric campaign (2 to 3 nights on a
 0.4 to 1 m telescope) to break the alias and publish in the Minor Planet Bulletin.
+
+## Corrections and prior work (due-diligence audit, 5 Dec 2026)
+
+An independent audit (full report: OPERATION ZEUS project, Rubin_Comets_Due_Diligence.md) found:
+
+* **Already reported by others.** Known comets sitting unlabelled in Rubin alerts were listed on the Rubin
+  Community Forum from 30 Jun 2026 (M. McLeod, thread 12204, including 491P on 27 Jun, C/2019 E3, 84P,
+  C/2025 A4, C/2025 M2, 230P, 294P, 70P, 94P); J. Kurlander (Rubin) confirmed the 1" radius; A. Sibilev runs
+  an at-scale catalogue (sso.fullnode.pro). Activity of 491P (at 3.97 au) and 99P (at 6.13 au, and to 6.7 au
+  in stacked follow-up) in Rubin data is published in Chandler et al., arXiv:2609.30361. Nothing in this
+  file is a first.
+* **Heliocentric distances.** The r_h column in results/comet_activity.csv is one value per comet, not per
+  epoch. Correct values: 491P 4.61 au (27 Jun 2026), 4.64 au (9 Jul), 4.90 au (12 Nov); 99P 6.66 au
+  (not 6.64 or 6.72); 357P 3.90 to 3.93 au; 218P 1.78 to 1.89 au.
+* **Time scale.** Rubin MJDs are TAI; the Miriade comparison appears to have used them as UTC (a 37 s slip,
+  about 0.2" for 357P and 218P). Fix before any astrometry is shared.
+* **Mechanism.** 28 of the 61 detections lie within 1" of prediction, so the 1" radius cannot explain all
+  missing labels; comets missing from Rubin's association catalogue is the likelier general cause.
+* **357P "clearly extended"** is not supported (ring values -0.08 to 0.95, no controls at SNR 13 to 40):
+  read "possibly extended". The 357P orbit offset (8.6 to 8.8" from the MPC orbit, 6.9 to 7.2" from Miriade)
+  was reproduced independently (T1). The 218P offset rests on one code path.
+* **MPC.** Rubin (1 Dec 2026) asks that community submissions of X05 data be vetted by Rubin first and that
+  general alert-stream submissions be held. We will not submit to the MPC directly.
